@@ -1,0 +1,62 @@
+=================================================================
+SU WOMEN'S LACROSSE 2024 — GROUND TRUTH (Pure Python)
+=================================================================
+
+── SEASON RECORD ──────────────────────────────────────────
+  Games played : 22
+  Wins         : 16
+  Losses       : 6
+
+── TEAM SCORING (game-by-game) ────────────────────────────
+  SU goals/game         mean= 15.23  median= 15.5  sd= 4.06  min=   7  max=  22
+  Opp goals/game        mean=  9.68  median=  9.5  sd= 3.83  min=   4  max=  18
+  Score margin          mean=  5.55  median=  8.0  sd= 6.35  min=  -7  max=  15
+
+── SCORING BREAKDOWN BY RESULT ────────────────────────────
+  Avg SU score in wins   : 17.19
+  Avg SU score in losses : 10.00
+  Avg margin of victory  : 8.62
+
+── NOTABLE GAMES ──────────────────────────────────────────
+  Most SU goals   : 22 vs Louisville (2024-03-30)
+  Fewest SU goals : 7 vs Boston College (2024-05-24)
+  Highest combined: 34 (Louisville, 2024-03-30)
+  Lowest combined : 17 (Maryland, 2024-02-17)
+
+── PLAYER LEADERS ─────────────────────────────────────────
+  Most goals   : Tyrrell Emma (70)
+  Most assists : Ward Emma (37)
+  Most points  : Tyrrell Emma (92)
+
+  Top-5 scorers (goals):
+    1. Tyrrell Emma          70  G  3.182 G/gp
+    2. Adamson Olivia        58  G  2.636 G/gp
+    3. Ward Emma             44  G  2.000 G/gp
+    4. Smith Natalie         44  G  2.095 G/gp
+    5. Baxter Maddy          30  G  1.364 G/gp
+
+── SHOT EFFICIENCY (players with ≥10 shots) ───────────────
+  Player                  SH     SH%    SOG%
+  Rode Meghan             11   0.727   0.727
+  Adamson Olivia         109   0.532   0.706
+  Tyrrell Emma           135   0.519   0.756
+  Ward Emma               90   0.489   0.767
+  Smith Natalie           91   0.484   0.747
+  Baxter Maddy            64   0.469   0.688
+  Sweitzer Savannah       54   0.444   0.722
+  Rowley Payton           55   0.418   0.764
+
+── DESCRIPTIVE STATS — KEY PLAYER COLUMNS ─────────────────
+  g     n=34  mean=   9.85  med=   0.0  sd= 18.48  min=   0  max=  70
+  a     n=34  mean=   4.41  med=   0.0  sd=  8.63  min=   0  max=  37
+  pts   n=34  mean=  14.26  med=   1.0  sd= 26.33  min=   0  max=  92
+  sh    n=34  mean=  21.06  med=   1.0  sd= 36.70  min=   0  max= 135
+  sog   n=34  mean=  15.32  med=   1.0  sd= 27.22  min=   0  max= 102
+  gb    n=34  mean=   9.62  med=   2.5  sd= 13.65  min=   0  max=  54
+  to    n=34  mean=   9.00  med=   5.0  sd= 10.09  min=   0  max=  32
+  ct    n=34  mean=   6.18  med=   1.0  sd= 10.17  min=   0  max=  45
+  dc    n=34  mean=  11.21  med=   0.0  sd= 40.72  min=   0  max= 234
+
+── DRAW CONTROLS ──────────────────────────────────────────
+  SU total draw controls  : 384
+  Top DC player: Mashewske Kate  (234 DC)

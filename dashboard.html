@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SU Women's Lacrosse 2024 — Analytics Dashboard</title>
+<style>
+  body { font-family: 'Segoe UI', sans-serif; background: #0d1117; color: #e6edf3; margin: 0; padding: 20px; }
+  h1 { color: #f97316; margin-bottom: 4px; }
+  h2 { color: #fb923c; font-size: 1.1em; margin: 28px 0 10px; border-bottom: 1px solid #30363d; padding-bottom: 6px; }
+  .subtitle { color: #8b949e; margin-bottom: 24px; font-size: 0.9em; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85em; }
+  th { background: #21262d; color: #f0883e; text-align: left; padding: 7px 10px; font-weight: 600; }
+  td { padding: 6px 10px; border-bottom: 1px solid #21262d; }
+  tr:hover td { background: #1c2128; }
+  .bar-wrap { background: #21262d; border-radius: 4px; height: 14px; overflow: hidden; }
+  .bar { height: 100%; border-radius: 4px; background: #f97316; }
+  .bar.blue { background: #3b82f6; }
+  .bar.green { background: #22c55e; }
+  .win { color: #22c55e; font-weight: bold; }
+  .loss { color: #ef4444; font-weight: bold; }
+  .highlight { color: #f97316; font-weight: bold; }
+  .stat-row { display: flex; justify-content: space-between; margin-bottom: 8px; }
+  .stat-val { font-size: 1.4em; font-weight: bold; color: #f97316; }
+  .stat-label { color: #8b949e; font-size: 0.8em; margin-top: 2px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+  .kpi { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 14px; text-align: center; }
+</style>
+</head>
+<body>
+<h1>🟠 Syracuse Women's Lacrosse 2024</h1>
+<p class="subtitle">Analytics dashboard — ground truth from cuse.com cumulative statistics</p>
+
+<div class="kpi-grid">
+  <div class="kpi"><div class="stat-val">16‑6</div><div class="stat-label">Season Record</div></div>
+  <div class="kpi"><div class="stat-val">335</div><div class="stat-label">Goals Scored</div></div>
+  <div class="kpi"><div class="stat-val">15.2</div><div class="stat-label">Avg Goals/Game</div></div>
+  <div class="kpi"><div class="stat-val">.468</div><div class="stat-label">Team Shot%</div></div>
+</div>
+
+<div class="grid">
+
+  <!-- Top Scorers -->
+  <div class="card">
+    <h2>Top Scorers — Goals</h2>
+    <table>
+      <tr><th>Player</th><th>G</th><th>GP</th><th>G/gp</th><th></th></tr>
+      <tr><td class="highlight">Tyrrell, Emma</td><td>70</td><td>22</td><td>3.18</td><td><div class="bar-wrap"><div class="bar" style="width:100%"></div></div></td></tr>
+      <tr><td>Adamson, Olivia</td><td>58</td><td>22</td><td>2.64</td><td><div class="bar-wrap"><div class="bar" style="width:83%"></div></div></td></tr>
+      <tr><td>Ward, Emma</td><td>44</td><td>22</td><td>2.00</td><td><div class="bar-wrap"><div class="bar" style="width:63%"></div></div></td></tr>
+      <tr><td>Smith, Natalie</td><td>44</td><td>21</td><td>2.10</td><td><div class="bar-wrap"><div class="bar" style="width:63%"></div></div></td></tr>
+      <tr><td>Baxter, Maddy</td><td>30</td><td>22</td><td>1.36</td><td><div class="bar-wrap"><div class="bar" style="width:43%"></div></div></td></tr>
+    </table>
+  </div>
+
+  <!-- Shot Efficiency -->
+  <div class="card">
+    <h2>Shot Efficiency (≥10 shots)</h2>
+    <table>
+      <tr><th>Player</th><th>SH</th><th>SH%</th><th>SOG%</th></tr>
+      <tr><td>Rode, Meghan</td><td>11</td><td class="highlight">.727</td><td>.727</td></tr>
+      <tr><td class="highlight">Adamson, Olivia</td><td>109</td><td>.532</td><td>.706</td></tr>
+      <tr><td class="highlight">Tyrrell, Emma</td><td>135</td><td>.519</td><td>.756</td></tr>
+      <tr><td>Ward, Emma</td><td>90</td><td>.489</td><td class="highlight">.767</td></tr>
+      <tr><td>Smith, Natalie</td><td>91</td><td>.484</td><td>.747</td></tr>
+      <tr><td>Baxter, Maddy</td><td>64</td><td>.469</td><td>.688</td></tr>
+    </table>
+  </div>
+
+  <!-- Game by Game Scores -->
+  <div class="card">
+    <h2>Score by Game</h2>
+    <table>
+      <tr><th>Opponent</th><th>Result</th><th>Score</th><th>Margin</th></tr>
+      <tr><td>Northwestern</td><td class="loss">L</td><td>15–18</td><td>-3</td></tr>
+      <tr><td>ARMY</td><td class="win">W</td><td>18–7</td><td>+11</td></tr>
+      <tr><td>Maryland</td><td class="loss">L</td><td>8–9</td><td>-1</td></tr>
+      <tr><td>Notre Dame</td><td class="win">W</td><td>16–14</td><td>+2</td></tr>
+      <tr><td>Duke</td><td class="win">W</td><td>15–8</td><td>+7</td></tr>
+      <tr><td>Stony Brook</td><td class="loss">L</td><td>12–13</td><td>-1</td></tr>
+      <tr><td>Virginia Tech</td><td class="win">W</td><td>15–5</td><td>+10</td></tr>
+      <tr><td>North Carolina</td><td class="win">W</td><td>20–5</td><td>+15</td></tr>
+      <tr><td>UAlbany</td><td class="win">W</td><td>20–11</td><td>+9</td></tr>
+      <tr><td>Virginia</td><td class="win">W</td><td>15–14</td><td>+1</td></tr>
+      <tr><td>Loyola</td><td class="win">W</td><td>16–13</td><td>+3</td></tr>
+      <tr><td class="highlight">Louisville</td><td class="win">W</td><td class="highlight">22–12</td><td>+10</td></tr>
+      <tr><td>Cornell</td><td class="win">W</td><td>17–4</td><td>+13</td></tr>
+      <tr><td>Pittsburgh</td><td class="win">W</td><td>16–7</td><td>+9</td></tr>
+      <tr><td>Clemson</td><td class="win">W</td><td>15–6</td><td>+9</td></tr>
+      <tr><td>Boston College</td><td class="loss">L</td><td>10–11</td><td>-1</td></tr>
+      <tr><td>Louisville (ACC)</td><td class="win">W</td><td>17–8</td><td>+9</td></tr>
+      <tr><td>Virginia (ACC)</td><td class="win">W</td><td>19–4</td><td>+15</td></tr>
+      <tr><td>Boston College (ACC)</td><td class="loss">L</td><td>8–15</td><td>-7</td></tr>
+      <tr><td>Stony Brook (NCAA)</td><td class="win">W</td><td>15–10</td><td>+5</td></tr>
+      <tr><td>Yale (NCAA)</td><td class="win">W</td><td>19–9</td><td>+10</td></tr>
+      <tr><td>Boston College (NCAA)</td><td class="loss">L</td><td>7–10</td><td>-3</td></tr>
+    </table>
+  </div>
+
+  <!-- Phase B Metrics -->
+  <div class="card">
+    <h2>Phase B — Derived Metrics</h2>
+    <table>
+      <tr><th>Player</th><th>GCS</th><th>ER</th><th>WCI</th></tr>
+      <tr><td>Mashewske, Kate</td><td class="highlight">10.68</td><td>—</td><td>0.00</td></tr>
+      <tr><td class="highlight">Tyrrell, Emma</td><td>4.77</td><td class="highlight">2.17</td><td class="highlight">15.04</td></tr>
+      <tr><td>Smith, Natalie</td><td>4.67</td><td>1.24</td><td>10.87</td></tr>
+      <tr><td>Goodale, Katie</td><td>4.43</td><td>—</td><td>0.03</td></tr>
+      <tr><td>Adamson, Olivia</td><td>4.36</td><td>2.01</td><td>5.74</td></tr>
+      <tr><td>Ward, Emma</td><td>3.82</td><td>1.80</td><td>8.68</td></tr>
+      <tr><td>Caramelli, Joely</td><td>1.23</td><td>0.25</td><td>9.46</td></tr>
+    </table>
+    <p style="font-size:0.78em; color:#8b949e; margin-top:10px;">
+      GCS = (G+A)/gp + (CT+DC)/gp &nbsp;|&nbsp; ER = (G/SH)×(PTS/gp) &nbsp;|&nbsp; WCI = GWG×3 + (PTS/gp)×0.727
+    </p>
+  </div>
+
+  <!-- Win/Loss Analysis -->
+  <div class="card" style="grid-column: 1 / -1;">
+    <h2>Wins vs. Losses — Key Averages</h2>
+    <table>
+      <tr><th>Metric</th><th>In Wins (16 games)</th><th>In Losses (6 games)</th><th>Delta</th></tr>
+      <tr><td>SU Goals/game</td><td class="win">17.19</td><td class="loss">10.00</td><td>−7.19</td></tr>
+      <tr><td>Opp Goals/game</td><td class="win">8.56</td><td class="loss">12.67</td><td>+4.11</td></tr>
+      <tr><td>Draw Controls/game</td><td class="win">18.62</td><td class="loss">14.33</td><td>−4.29</td></tr>
+      <tr><td>Turnovers/game</td><td>14.44</td><td>14.17</td><td>−0.27 (minimal)</td></tr>
+      <tr><td>Caused TOs/game</td><td class="win">9.94</td><td class="loss">8.50</td><td>−1.44</td></tr>
+    </table>
+    <p style="font-size:0.82em; color:#8b949e; margin-top:10px;">
+      Loss margins: −7, −3, −3, −1, −1, −1 &nbsp;|&nbsp; 5 of 6 losses decided by ≤3 goals
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
